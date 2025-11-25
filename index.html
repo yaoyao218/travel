@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>夢想旅遊 Dream Travel</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: "Microsoft JhengHei", sans-serif;
+            background-color: #f7f7f7;
+        }
+        header {
+            background: url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e') center/cover no-repeat;
+            height: 60vh;
+            color: white;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-shadow: 0 2px 6px rgba(0,0,0,0.6);
+        }
+        header h1 {
+            font-size: 3rem;
+            margin: 0;
+        }
+        header p {
+            font-size: 1.3rem;
+        }
+        nav {
+            background-color: #333;
+            padding: 10px 0;
+        }
+        nav ul {
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            list-style: none;
+        }
+        nav li {
+            margin: 0 20px;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        section {
+            padding: 40px 10%;
+        }
+        h2 {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+        .destinations {
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+        }
+        .box {
+            background-color: white;
+            width: 30%;
+            margin-bottom: 30px;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+        .box img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+        }
+        .box h3 {
+            margin: 15px;
+        }
+        .box p {
+            margin: 0 15px 20px 15px;
+            line-height: 1.6;
+        }
+        form {
+            max-width: 500px;
+            margin: 0 auto;
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+        form input, form textarea {
+            width: 100%;
+            padding: 10px;
+            margin: 10px 0;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+        form button {
+            width: 100%;
+            padding: 10px;
+            background-color: #0078ff;
+            border: none;
+            color: white;
+            font-size: 1rem;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 15px 0;
+            margin-top: 40px;
+        }
+        @media(max-width: 900px) {
+            .box {
+                width: 45%;
+            }
+        }
+        @media(max-width: 600px) {
+            .box {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>夢想旅遊 Dream Travel</h1>
+        <p>探索世界，從這裡開始</p>
+    </header>
+
+    <!-- Navigation -->
+    <nav>
+        <ul>
+            <li><a href="#destinations">熱門景點</a></li>
+            <li><a href="#tours">推薦行程</a></li>
+            <li><a href="#contact">聯絡我們</a></li>
+        </ul>
+    </nav>
+
+    <!-- Destinations -->
+    <section id="destinations">
+        <h2>熱門旅遊目的地</h2>
+        <div class="destinations">
+            <div class="box">
+                <img src="https://images.unsplash.com/photo-1505761671935-60b3a7427bad" alt="日本">
+                <h3>日本 · 東京</h3>
+                <p>感受現代與傳統的交織，體驗迷人的都市魅力。</p>
+            </div>
+            <div class="box">
+                <img src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c" alt="巴黎">
+                <h3>法國 · 巴黎</h3>
+                <p>浪漫之都，艾菲爾鐵塔與塞納河畔等待你的到訪。</p>
+            </div>
+            <div class="box">
+                <img src="https://images.unsplash.com/photo-1467269204594-9661b134dd2b" alt="峇里島">
+                <h3>印尼 · 峇里島</h3>
+                <p>陽光、海灘與度假氛圍，享受放鬆的旅遊天堂。</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tours -->
+    <section id="tours">
+        <h2>推薦行程</h2>
+        <p style="text-align:center;">我們為你精心挑選最值得的旅遊路線，讓你的旅途更輕鬆、美好。</p>
+        <ul style="max-width: 600px; margin: 20px auto; line-height: 1.8;">
+            <li>🏯 日本東京 5 日深度文化之旅</li>
+            <li>🗼 巴黎藝術與浪漫 7 日之旅</li>
+            <li>🏖️ 峇里島豪華度假 4 日放鬆行程</li>
+            <li>🏞️ 瑞士阿爾卑斯山 6 日自然冒險</li>
+        </ul>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact">
+        <h2>聯絡我們</h2>
+        <form>
+            <input type="text" placeholder="你的名字" required>
+            <input type="email" placeholder="你的 Email" required>
+            <textarea rows="5" placeholder="你的訊息"></textarea>
+            <button type="submit">送出</button>
+        </form>
+    </section>
+
+    <footer>
+        © 2025 Dream Travel 旅遊網 | Designed by ChatGPT
+    </footer>
+
+</body>
+</html>
